@@ -9,6 +9,8 @@ circle, where one stroke over the launcher, a game or a settings screen opens th
 No internet permission, no accounts, no analytics, no data collection of any kind. Every sigil
 you make is stored locally on your phone and is entirely private.
 
+![The altar — Sigil Gesture App compass hub](docs/screenshots/01-altar.jpg)
+
 ## What it does
 
 **The box (north).** Type a word or phrase. Each letter becomes a digit, so `bad` becomes `214`.
