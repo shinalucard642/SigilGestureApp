@@ -45,10 +45,11 @@ The project builds with the Android Gradle plugin:
 ```sh
 git clone https://github.com/shinalucard642/SigilGestureApp.git
 cd SigilGestureApp
-./gradlew assembleRelease        # or open the folder in Android Studio
+gradle assembleRelease           # Android Studio can also open the folder directly
 ```
 
-Java 17 and Android SDK 36 are required. The sources live in `java/` and `res/` at the project root
+Java 17, Android SDK 36 and Gradle 8.9 or newer are required. No Gradle wrapper is committed,
+so use your own `gradle` (Android Studio adds a wrapper when it opens the project). The sources live in `java/` and `res/` at the project root
 rather than under `app/src/main`; `build.gradle` points the Android plugin at them.
 
 For a signed release, copy `keystore.properties.example` to `keystore.properties`, point it at your
