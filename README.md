@@ -9,7 +9,13 @@ circle, where one stroke over the launcher, a game or a settings screen opens th
 No internet permission, no accounts, no analytics, no data collection of any kind. Every sigil
 you make is stored locally on your phone and is entirely private.
 
-![The altar — Sigil Gesture App compass hub](docs/screenshots/01-altar.jpg)
+## Screenshots
+
+| | | | |
+|:--:|:--:|:--:|:--:|
+| ![Sigil Gesture App](docs/screenshots/1.jpg) | ![Sigil Gesture App](docs/screenshots/2.jpg) | ![Sigil Gesture App](docs/screenshots/3.jpg) | ![Sigil Gesture App](docs/screenshots/4.jpg) |
+
+*The altar, the box, binding a sigil, and the west permits screen showing the 2 permits (draw over other apps + accessibility service). No data collected; every sigil stays local and private.*
 
 ## What it does
 
