@@ -6,7 +6,8 @@ Letters become numbers (A=1 … I=9, J=1 … Z=8), the numbers are cast into a b
 through them is your sigil. The app draws it, saves it as a PNG, and can hand it to the gesture
 circle, where one stroke over the launcher, a game or a settings screen opens the app you bound it to.
 
-No internet permission, no accounts, no analytics. Everything stays on the phone.
+No internet permission, no accounts, no analytics, no data collection of any kind. Every sigil
+you make is stored locally on your phone and is entirely private.
 
 ## What it does
 
@@ -25,12 +26,30 @@ each, and the west screen shows the two permissions the circle needs.
 
 ## Permissions
 
+The west screen of the app (the permits screen) lists exactly what is needed and links straight to
+Android's own switches for each one: **2 permits**, nothing else.
+
 - **Draw over other apps** — the star and the drawing sheet appear on top of whatever is open.
 - **Accessibility service** — keeps the overlay alive and notices when the screen changes, so the
   star follows you between apps. It does not read screen content, type for you, or send anything
   anywhere.
 
 The app requests no internet permission at all, so it cannot phone home even in principle.
+
+## Privacy
+
+- **No data is collected.** No accounts, no analytics, no crash reporting, no advertising, no
+  tracking, no telemetry. The app has no internet permission, so it has no way to send anything off
+  the phone even if it wanted to.
+- **Everything stays on the phone.** The words you type, the sigils you draw, the apps you bind and
+  the PNGs you save live only in the app's private storage on your device — plus
+  `Pictures/SigilBox` for the images you export yourself.
+- **Every sigil is entirely private.** There is no sync, no cloud, no backup service and no server.
+  Nobody, including the author, can see a word you turned into a sigil or an app you bound.
+- **Nothing is shared.** The overlay and the accessibility service work inside your phone only; the
+  service hosts the star and does not read the screen.
+- Uninstalling the app (or clearing its data) deletes all of it; no copy exists anywhere else.
+
 
 ## Install
 
