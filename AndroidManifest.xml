@@ -1,0 +1,73 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.anontek.gestureapp3">
+
+    <uses-permission android:name="android.permission.SYSTEM_ALERT_WINDOW" />
+
+    <queries>
+        <intent>
+            <action android:name="android.intent.action.MAIN" />
+            <category android:name="android.intent.category.LAUNCHER" />
+        </intent>
+    </queries>
+
+    <application
+        android:label="@string/app_name"
+        android:icon="@drawable/ic_launcher"
+        android:theme="@android:style/Theme.DeviceDefault.NoActionBar">
+
+        <activity
+            android:name=".MainActivity"
+            android:exported="true"
+            android:label="@string/app_name">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+
+        <activity
+            android:name=".BoxActivity"
+            android:exported="false"
+            android:windowSoftInputMode="adjustResize"
+            android:label="The Box" />
+
+        <activity
+            android:name=".SavedActivity"
+            android:exported="false"
+            android:label="Sigil Shelf" />
+
+        <activity
+            android:name=".CustomizeActivity"
+            android:exported="false"
+            android:label="Bind a Sigil" />
+
+        <activity
+            android:name=".ImportSigilActivity"
+            android:exported="true"
+            android:label="Bind This Sigil" />
+
+        <activity
+            android:name=".SavedSigilsActivity"
+            android:exported="false"
+            android:label="Bound Sigils" />
+
+        <activity
+            android:name=".SettingsActivity"
+            android:exported="false"
+            android:label="The Circle" />
+
+        <service
+            android:name=".SigilAccessibilityService"
+            android:exported="true"
+            android:label="@string/app_name"
+            android:permission="android.permission.BIND_ACCESSIBILITY_SERVICE">
+            <intent-filter>
+                <action android:name="android.accessibilityservice.AccessibilityService" />
+            </intent-filter>
+            <meta-data
+                android:name="android.accessibilityservice"
+                android:resource="@xml/accessibility_service_config" />
+        </service>
+    </application>
+</manifest>

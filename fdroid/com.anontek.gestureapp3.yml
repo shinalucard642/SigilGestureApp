@@ -1,0 +1,29 @@
+# Draft metadata for a merge request to https://gitlab.com/fdroid/fdroiddata
+# Copy this file to fdroiddata/metadata/com.anontek.gestureapp3.yml and fill in the blanks.
+AntiFeatures:
+  # none
+Categories:
+  - System
+License: GPL-3.0-or-later
+AuthorName: YOUR NAME
+AuthorEmail: YOUR EMAIL
+SourceCode: https://github.com/USER/SigilGestureApp
+IssueTracker: https://github.com/USER/SigilGestureApp/issues
+Changelog: https://github.com/USER/SigilGestureApp/blob/master/CHANGELOG.md
+
+AutoName: Sigil Gesture App
+
+RepoType: git
+Repo: https://github.com/USER/SigilGestureApp.git
+
+Builds:
+  - versionName: '2.2'
+    versionCode: 12
+    commit: v2.2
+    gradle:
+      - yes
+
+AutoUpdateMode: Version
+UpdateCheckMode: Tags
+CurrentVersion: '2.2'
+CurrentVersionCode: 12

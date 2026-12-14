@@ -1,0 +1,16 @@
+# build output
+build/
+dist/
+*.apk
+*.aab
+# signing material — never commit these
+keystore.properties
+*.jks
+*.keystore
+# editors
+.idea/
+*.iml
+.DS_Store
+
+# signing material lives outside the repository
+keys/

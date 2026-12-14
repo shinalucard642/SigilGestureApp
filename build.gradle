@@ -1,0 +1,82 @@
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
+// The plain aapt2/javac toolchain used to build this on a phone needs
+// <manifest package="...">; the Android Gradle plugin no longer accepts that
+// attribute, so the Gradle build writes a copy without it.
+def gradleManifest = layout.buildDirectory.file('manifest/AndroidManifest.xml')
+
+tasks.register('prepareManifest') {
+    def src = file('AndroidManifest.xml')
+    def out = gradleManifest
+    inputs.file(src)
+    outputs.file(out)
+    doLast {
+        def text = src.getText('UTF-8').replaceFirst(/\s+package="[^"]*"/, '')
+        out.get().asFile.parentFile.mkdirs()
+        out.get().asFile.setText(text, 'UTF-8')
+    }
+}
+
+def keystoreProperties = new Properties()
+def keystorePropertiesFile = rootProject.file('keystore.properties')
+def hasKeystore = keystorePropertiesFile.exists()
+if (hasKeystore) {
+    keystorePropertiesFile.withInputStream { keystoreProperties.load(it) }
+}
+
+android {
+    namespace 'com.anontek.gestureapp3'
+    compileSdk 36
+
+    sourceSets {
+        main {
+            manifest.srcFile gradleManifest.get().asFile
+            java.srcDirs = ['java']
+            res.srcDirs = ['res']
+            assets.srcDirs = ['assets']
+        }
+    }
+
+    defaultConfig {
+        applicationId 'com.anontek.gestureapp3'
+        minSdk 29
+        targetSdk 36
+        versionCode 12
+        versionName '2.2'
+    }
+
+    if (hasKeystore) {
+        signingConfigs {
+            release {
+                storeFile file(keystoreProperties['storeFile'])
+                storePassword keystoreProperties['storePassword']
+                keyAlias keystoreProperties['keyAlias']
+                keyPassword keystoreProperties['keyPassword']
+            }
+        }
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            if (hasKeystore) {
+                signingConfig signingConfigs.release
+            }
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+
+    lint {
+        abortOnError false
+    }
+}
+
+tasks.named('preBuild').configure {
+    dependsOn 'prepareManifest'
+}

@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sigil Gesture App</string>
+    <string name="service_description">Draw a sigil over any screen to open the app you bound it to.</string>
+</resources>
