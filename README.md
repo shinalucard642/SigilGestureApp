@@ -34,7 +34,7 @@ The app requests no internet permission at all, so it cannot phone home even in 
 
 ## Install
 
-Download the APK from the [Releases](../../releases) page and open it. Android 10 or newer.
+Download the APK from the [Releases](https://github.com/shinalucard642/SigilGestureApp/releases) page and open it. Android 10 or newer.
 You will need to allow installing unknown apps for your browser or file manager, and then grant the
 two permissions from the west screen.
 
@@ -43,7 +43,7 @@ two permissions from the west screen.
 The project builds with the Android Gradle plugin:
 
 ```sh
-git clone https://github.com/USER/SigilGestureApp.git
+git clone https://github.com/shinalucard642/SigilGestureApp.git
 cd SigilGestureApp
 ./gradlew assembleRelease        # or open the folder in Android Studio
 ```

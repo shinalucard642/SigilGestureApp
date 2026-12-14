@@ -5,16 +5,16 @@ AntiFeatures:
 Categories:
   - System
 License: GPL-3.0-or-later
-AuthorName: YOUR NAME
-AuthorEmail: YOUR EMAIL
-SourceCode: https://github.com/USER/SigilGestureApp
-IssueTracker: https://github.com/USER/SigilGestureApp/issues
-Changelog: https://github.com/USER/SigilGestureApp/blob/master/CHANGELOG.md
+AuthorName: aNonTek
+AuthorEmail: aNonTek@users.noreply.github.com
+SourceCode: https://github.com/shinalucard642/SigilGestureApp
+IssueTracker: https://github.com/shinalucard642/SigilGestureApp/issues
+Changelog: https://github.com/shinalucard642/SigilGestureApp/blob/master/CHANGELOG.md
 
 AutoName: Sigil Gesture App
 
 RepoType: git
-Repo: https://github.com/USER/SigilGestureApp.git
+Repo: https://github.com/shinalucard642/SigilGestureApp.git
 
 Builds:
   - versionName: '2.2'
