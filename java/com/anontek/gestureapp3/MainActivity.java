@@ -39,7 +39,7 @@ public class MainActivity extends Activity {
         frame.addView(sc, new FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT));
 
         CandleView candles = new CandleView(this);
-        FrameLayout.LayoutParams clp = new FrameLayout.LayoutParams(MATCH_PARENT, Altar.px(this, 104));
+        FrameLayout.LayoutParams clp = new FrameLayout.LayoutParams(MATCH_PARENT, Altar.px(this, 132));
         clp.gravity = Gravity.BOTTOM;
         frame.addView(candles, clp);
         setContentView(frame);

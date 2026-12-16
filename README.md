@@ -65,6 +65,14 @@ Download the APK from the [Releases](https://github.com/shinalucard642/SigilGest
 You will need to allow installing unknown apps for your browser or file manager, and then grant the
 two permissions from the west screen.
 
+## Quick start (see it work)
+
+1. Install the APK and open **Sigil Gesture App**.
+2. On the compass, tap **west** (Permits) and turn on the 2 permits: *Draw over other apps* and the app's *Accessibility service*. Go back to the altar.
+3. Tap **north** (the box). Type a word (e.g. `notes`), see the numbers/sigil appear, then tap **Send to circle** to hand that sigil to the binder.
+4. In the binder, pick an app (e.g. Notes), tap **Save sigil**. The small star appears at the edge of the screen.
+5. Leave the app. Tap the star, draw the same sigil you made, and the bound app opens. You can see or delete bindings from **south** (Bound sigils).
+
 ## Build
 
 The project builds with the Android Gradle plugin:
